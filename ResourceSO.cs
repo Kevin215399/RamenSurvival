@@ -1,0 +1,12 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+[CreateAssetMenu]
+public class ResourceSO : ScriptableObject
+{
+    public int resourceID;
+    public string resourceName;
+    public Sprite icon;
+    public GameObject prefab;
+    public float destroyTime;
+}
